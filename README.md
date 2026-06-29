@@ -14,8 +14,8 @@
 
 - 🎬 Favorite anime - *Code Geass* 
 - 🎮 Favorite game - *Hollow Knight*
-- 🎲 Plays a lot of D&D 
 - ☕ Not super into Coffee OR Tea
+- 🎲 Plays a lot of D&D 
 
 ---
 

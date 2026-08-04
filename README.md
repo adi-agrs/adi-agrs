@@ -2,10 +2,9 @@
 
 3rd-year CS student at Purdue (ML Track)
 
-- 🔍 Currently exploring **LLMs & NLP** — interested in how these models actually work under the hood
-- 🎨 Artist & designer on the side — I care about things looking as good as they work
-- 🗂️ Some experience leading/managing projects, not just building them
-- 🛠️ I like building **useful** things over flashy things
+- 🔍 Currently exploring **LLMs & NLP**
+- 🎨 Artist and designer on the side. I care about things looking as good as they work
+- 🗂️ Some experience managing projects.
 - 📫 Best way to reach me: **adityaagrawal9835@gmail.com**
 
 ---
@@ -13,9 +12,9 @@
 ### A little more about me
 
 - 🎬 Favorite anime - *Code Geass* 
-- 🎮 Favorite game - *Hollow Knight*
-- ☕ Not super into Coffee OR Tea
-- 🎲 Plays a lot of D&D 
+- 🎮 Favorite game - *Baldur's Gate 3*
+- 🎵 I like listening to music *constantly*
+- 🎲 Plays a lot of D&D and Magic the Gathering
 
 ---
 
